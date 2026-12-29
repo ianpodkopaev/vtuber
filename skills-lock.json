@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "character-3d": {
+      "commit": "5b5115cb8fca28b7c9dc37fa9e4d878d5b449695",
+      "computedHash": "c36372c8da642acea46fc3741c3b90ccc874fb5b8cad9d49f221bd4c1c650730",
+      "skillPath": "SKILL.md",
+      "source": "CheshireMew/character-3d",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "head": {"center": [0,0,0], "radii": [82,92,104]},
+  "recipe": {"style":"custom", "stations":72, "strokes":4, "strands":48},
+  "locks": {
+    "curl.L": {
+      "group":"temple",
+      "front":[[0,-12,120],[0.27,-73,88],[0.56,-92,15],[0.81,-79,-51],[1,-43,-72]],
+      "depth":[[0,-11],[0.35,-51],[0.69,-69],[1,-84]],
+      "axis":[0.52,-0.84,0],
+      "profile":[[0,2,2,1,0],[0.3,12,15,8,-6],[0.72,19,12,8,8],[0.89,8,7,5,14],[1,0,0,0,26]],
+      "fit":true
+    },
+    "curl.R": {"mirror":"curl.L", "group":"temple"},
+    "tip.L": {"parent":"curl.L","group":"tip","at":0.48,"root_across":0.22,
+              "tip_offset_mm":[-15,-13,-6],"width_scale":0.7,"roll_deg":-14},
+    "tip.R": {"mirror":"tip.L","group":"tip"}
+  },
+  "rules":[
+    {"kind":"clearance","lock":"curl.L","mm":1},
+    {"kind":"gap","lock":"curl.R","other":"curl.L","mm":12,"range":[0.35,1]}
+  ]
+}

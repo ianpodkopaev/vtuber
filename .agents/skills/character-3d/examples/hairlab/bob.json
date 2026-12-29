@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "recipe": {
+    "style": "bob", "bangs": "sweep", "count": 22, "fringe_count": 12,
+    "layers": 2, "wisps": 10, "stations": 84, "seed": 37, "sides": 16,
+    "part": -0.04, "crown_volume_mm": 17, "side_volume_mm": 19,
+    "length_offset_mm": -9, "curl_radius_mm": 25, "curl_angle_deg": 68,
+    "bang_offset_mm": 3, "symmetry": 0.52, "strokes": 3, "strands": 46,
+    "color": [0.30, 0.235, 0.46], "highlight": [0.78, 0.62, 0.91]
+  },
+  "locks": {
+    "A06": {"tip_offset_mm": [8, -3, -4], "roll_deg": -12},
+    "A06.1": {"parent":"A06", "at":0.61, "root_across":-0.36,
+              "tip_offset_mm":[-13, -5, 4], "width_scale":0.7, "thickness_scale":0.66},
+    "A08": {"tip_offset_mm":[4, -4, -6]},
+    "B1.02": {"tip_offset_mm":[-9,-8,11], "curl_angle_deg":82},
+    "B1.21": {"tip_offset_mm":[11,-8,6], "curl_angle_deg":87},
+    "B2.04": {"curl_angle_deg":-51},
+    "B2.20": {"curl_angle_deg":-42}
+  },
+  "rules": [
+    {"kind":"clearance", "lock":"A06", "range":[0.42,1], "mm":3, "adjust":true, "limit_mm":8}
+  ]
+}

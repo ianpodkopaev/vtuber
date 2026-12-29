@@ -1,0 +1,59 @@
+{
+  "view": "back",
+  "lineart": true,
+  "part_px": [624, 312],
+  "bounds_px": [178, 310, 1078, 1078],
+  "section": [320, 580, 930],
+  "spacing_px": 33,
+  "max_gap_px": 24,
+  "extra_sections": [
+    {
+      "section": [340, 780, 910],
+      "spacing_px": 39
+    },
+    {
+      "section": [190, 950, 1065],
+      "spacing_px": 54
+    }
+  ],
+  "crown_y": 239,
+  "hem_y": 1082,
+  "selection": {
+    "min_span": 0.32,
+    "min_extent": 0.6,
+    "min_coverage": 0.6,
+    "liner_start": 0.86
+  },
+  "ribbons": {
+    "B2.S01": {
+      "via_px": [
+        [288, 704],
+        [253, 774],
+        [221, 829],
+        [193, 903],
+        [182, 976],
+        [200, 1022],
+        [239, 1052]
+      ],
+      "width_px": 31,
+      "kind": "under",
+      "parent": "B2.S02"
+    },
+    "B2.S13": {
+      "via_px": [
+        [983, 697],
+        [1006, 761],
+        [1045, 824],
+        [1074, 887],
+        [1087, 971],
+        [1079, 1013],
+        [1058, 1036],
+        [1029, 1050],
+        [1003, 1052]
+      ],
+      "width_px": 30,
+      "kind": "under",
+      "parent": "B2.S12"
+    }
+  }
+}

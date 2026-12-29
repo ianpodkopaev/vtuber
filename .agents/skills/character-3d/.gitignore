@@ -1,0 +1,16 @@
+/artifacts/
+# Local Blender masters, source models, textures, previews and generated index
+/assets/bases/
+/local.json
+__pycache__/
+*.py[cod]
+
+# Local development tools, projects and their supporting files
+/form3d/
+*.f3d
+*.f3d-*
+/scripts/anime/
+/examples/anime/
+/tests/pilot_*.py
+/references/anime-pilot.md
+/LICENSE-anime-pilot.txt

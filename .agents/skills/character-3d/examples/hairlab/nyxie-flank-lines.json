@@ -1,0 +1,54 @@
+{
+  "view": "rear-three",
+  "lineart": true,
+  "part_px": [710, 284],
+  "bounds_px": [306, 417, 792, 883],
+  "section": [341, 595, 503],
+  "spacing_px": 36,
+  "max_gap_px": 27,
+  "extra_sections": [
+    {
+      "section": [342, 714, 617],
+      "spacing_px": 48
+    }
+  ],
+  "crown_y": 237,
+  "hem_y": 1051,
+  "center_x": 626,
+  "selection": {
+    "min_span": 0.24,
+    "min_extent": 0.54,
+    "min_coverage": 0.65,
+    "liner_start": 0.86
+  },
+  "ribbons": {
+    "S03": {
+      "via_px": [
+        [441, 510],
+        [479, 618],
+        [530, 653],
+        [569, 672],
+        [640, 692],
+        [706, 707],
+        [745, 720]
+      ],
+      "width_px": 36,
+      "taper_start": 0.15,
+      "kind": "veil"
+    },
+    "B1.S03": {
+      "via_px": [
+        [564, 469],
+        [556, 591],
+        [569, 672],
+        [604, 759],
+        [649, 812],
+        [723, 864],
+        [761, 875],
+        [781, 872]
+      ],
+      "width_px": 58,
+      "kind": "veil"
+    }
+  }
+}

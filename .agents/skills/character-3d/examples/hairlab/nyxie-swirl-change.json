@@ -1,0 +1,51 @@
+{
+  "recipe": {
+    "wisps": 0,
+    "layered": {
+      "back_pairs": 0,
+      "nape_fill": 0.89,
+      "nape_raise_mm": 13
+    },
+    "dress": {
+      "cuts_mm": {
+        "D.L1": null,
+        "D.L2": null,
+        "D.R1": null,
+        "D.R2": null
+      },
+      "crossings": [
+        {
+          "over": "A.R",
+          "under": "A.L",
+          "view": "front",
+          "start": 0.69,
+          "gap_mm": 0.9
+        },
+        {
+          "over": "A.arc",
+          "under": "A.R",
+          "view": "front",
+          "start": 0.51,
+          "gap_mm": 0.55
+        }
+      ],
+      "flow": {
+        "nape_tuck_mm": 21,
+        "liner_inset_mm": 17,
+        "curl_relief_mm": 14,
+        "width_scale": 1.01,
+        "side_release_mm": 31,
+        "fan_mm": 3.5
+      }
+    },
+    "finish": {
+      "tip": [
+        0.027,
+        0.046,
+        0.245
+      ],
+      "tip_start": -0.22,
+      "glint_width": 0.077
+    }
+  }
+}

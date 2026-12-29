@@ -1,0 +1,9 @@
+# Vendored base-body downloads: CC0, re-downloadable, and the vendor trees
+# contain >100 MB PSDs that GitHub rejects outright. The indexed master
+# (assets/bases/siroino.blend, 2 MB) and library.json stay tracked.
+SiroinoSotai_1.0.zip
+.agents/skills/character-3d/assets/bases/src/
+.agents/skills/character-3d/assets/bases/src-local/
+
+# Blender autosaves / temp
+*.blend1

@@ -1,0 +1,40 @@
+{
+  "name": "Nyxie Fusion02 • Body05 • Brooch04",
+  "size": [560, 640],
+  "fps": 15,
+  "camera": {"name": "M04 · 全身正交", "height": 0.704, "center": 1.445, "distance": 5},
+  "scene": {"发色版本": "B4", "胸饰版本": "Brooch04"},
+  "required": ["领口滚边"],
+  "rig": "Nyxie | Portrait",
+  "mute": ["Nyxie | Dynamics"],
+  "omit_below": 0.93,
+  "keep_prefix": ["参考", "发束", "夜希 · 猫耳"],
+  "face": {
+    "Jaw_Open": ["jaw", 1, 0],
+    "Smile": ["smile", 1, 0],
+    "Stretch": ["stretch", 1, 0],
+    "Round": ["roundness", 1, 0],
+    "Seal": ["seal", 1, 0],
+    "Look_X": ["look", 1, 0],
+    "Blink_L": ["blink", 1, 0],
+    "Blink_R": ["blink", 1, 0],
+    "Brow_L": ["brow", 1, 0],
+    "Brow_R": ["brow", 0.86, 0]
+  },
+  "extra": {
+    "EF01.耳尖.L": ["brow", 0.12, 0.04],
+    "EF01.耳尖.R": ["brow", 0.13, 0.018]
+  },
+  "bones": {
+    "Head": [["nod", 0.8], ["yaw", 0.8], ["tilt", 1]],
+    "Neck": [["nod", 0.2], ["yaw", 0.2], ["tilt", 0]],
+    "Chest": [["breath", 1], ["yaw", 0], ["tilt", 0]]
+  },
+  "motion": {"smile": 0.15, "breath": 0.43, "brow": 0.055, "blink": 1, "nod": 1.65, "yaw": -6.9, "look": -0.245, "tilt": 0.6, "jaw": 0.56, "roundness": 0.56, "stretch": 0.36, "seal": 0.68},
+  "blend": "Nyxie-Fusion02-Body05-Brooch04.blend",
+  "webgl": {
+    "studio": "Nyxie-Realtime-09", "support": "Nyxie-Realtime-06",
+    "model": "Nyxie-Fusion02.glb", "identity": "Fusion02", "action": "idle", "scale": 2,
+    "fit": "fusion02-fit.mjs"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "recipe":{"nape":12},
+  "locks": {
+    "A04": {"tip_offset_mm":[-1,-2,5]},
+    "A05.d1": {"tip_offset_mm":[4,-6,-2]},
+    "A03.d1": {"tip_offset_mm":[-7,-5,3]},
+    "A04.d1": {"tip_offset_mm":[-7,-3,3]},
+    "B2.22": {"tip_offset_mm":[-8,-14,-4], "width_scale":0.92},
+    "B2.01": {"tip_offset_mm":[9,-9,10], "width_scale":0.86},
+    "B1.01": {"tip_offset_mm":[-4,4,-5]},
+    "B1.22": {"tip_offset_mm":[7,5,-4]}
+  },
+  "limits": {"eyes_clear":true, "min_scalp_mm":1, "max_peak_deg":16}
+}

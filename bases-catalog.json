@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "version": "siroino",
+      "role": "body",
+      "object": "SiroinoSotai_PC",
+      "bindings": {
+        "outfit": [
+          "Shoulder_OFF",
+          "Hand_OFF"
+        ],
+        "proportion": [
+          "All_M",
+          "All_L",
+          "Spine_Slim"
+        ]
+      },
+      "notes": "PC 版，60 骨，未带 VRC 扭转约束。",
+      "pair": null,
+      "source": "siroino/SiroinoSotai.blend",
+      "profile": {
+        "credit": "Siroino Works · SiroinoSotai 1.0",
+        "url": "https://booth.pm/ja/items/8268676",
+        "only": [
+          "SiroinoSotai_PC"
+        ],
+        "rename": {},
+        "colors": {},
+        "license": "CC0-1.0",
+        "sha256": "d5bc3c6031d0f095c6ae509b19a71c3e2b33f3f9f1f43fbc4dc5b1132d7dd677"
+      }
+    }
+  ]
+}
